@@ -1,5 +1,6 @@
-<!DOCTYPE html>
-<html lang="en">
+
+    <!DOCTYPE html>
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,16 +19,16 @@
                     <li><a href="#education">Education</a></li>
                     <li><a href="#certifications">Certifications</a></li>
                     <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a  id="last" href="#contact">Contact</a></li>
+                    <button id="mode-change" class="mode-btn"> Light</button>
                 </ul>
             </nav>
         </div>
     </header>
-    <!--about-->
-    <section id="about">
+    <section id="hero">
         <div class="container">
             <h1>Hello, I am Bhavyasri</h1>
-            <p>A passionate software developer  with a focus on creating beautiful and functional websites</p>
+            <p>An Aspiring Software Engineer having good knowledge in Fullstack,Java and problem-solving skills</p>
             <a href="#projects" class="btn">View My Work</a>
         </div>
     </section>
@@ -38,12 +39,12 @@
             <h2>About Me</h2>
             <div class="about-content">
                 <div class="about-img">
-                     <img src="image.png" alt="Bhavyasri image" style="height: 350px;">
+                     <img src="myimage.png" alt="Bhavyasri image" style="height: 350px;">
                 </div>
                 <div class="about-text">
-                    <h3>Aspiring software Engineer</h3>
-                    <p>I am a pre-final year student studying in computer science at CMRCET ,Hyderabad</p>
-                    <p>I am interested to gain practical knowledge by solving real-life problems </p>
+                    <h3>Aspiring Software Engineer</h3>
+                    <p>I am a pre-final year student studying in computer science at CMRCET, Hyderabad</p>
+                    <p>I am interested to gain practical knowledge by solving real-life problems</p>
                     <p>I'm constantly learning new skills and currently exploring React.js and Node.js to expand my development capabilities.</p>
                 </div>
             </div>
@@ -60,8 +61,8 @@
                         <h3>Bachelor of Technology</h3>
                         <p>CMR COLLEGE OF ENGINEERING AND TECHNOLOGY</p>
                         <p>2023-2027</p>
-                        <p>CGPA:8.2/10</p>
-                        <p>computer science and engineering(AI & ML)</p>
+                        <p>CGPA: 8.2/10</p>
+                        <p>Computer Science and Engineering (AI & ML)</p>
                     </div>
                 </div>
                 <div class="timeline-item">
@@ -69,49 +70,47 @@
                         <h3>Intermediate</h3>
                         <p>SR JUNIOR COLLEGE</p>
                         <p>2021 - 2023</p>
-                        <p>Score:985/1000(MPC)</p>
+                        <p>Score: 985/1000 (MPC)</p>
                     </div>
-                </div>
                 </div>
             </div>
         </div>
     </section>
+
     <!-- Certifications Section -->
     <section id="certifications">
         <div class="container">
             <h2>Certifications</h2>
             <div class="cert-grid">
                 <div class="cert-card">
-                    <div class="cert-img">   
-                    </div>
                     <div class="cert-details">
-                        <h3 style="color: blue;">AI foundational Certificate</h3>
+                        <h3>AI Foundational Certificate</h3>
                         <p><strong>Issued by: Hexart.in</strong></p>
                         <p>August 2025</p>
-                        <p>Explored AI fundamentals, learned Python and Machine Learning, and
- applied them through hands-on projects to build real-world skills.</p>
-<a href="https://drive.google.com/file/d/11laVrEDJ3hpdi_z6b_yRXOkmfJXGo6NY/view?usp=sharing"> Certificate link</a>
+                        <p>Explored AI fundamentals, learned Python and Machine Learning, and applied them through hands-on projects to build real-world skills.</p>
+                        <a href="https://drive.google.com/file/d/11laVrEDJ3hpdi_z6b_yRXOkmfJXGo6NY/view?usp=sharing" class="cert-link">Certificate link</a>
                     </div>
                 </div>
                 <div class="cert-card">  
                     <div class="cert-details">
-                        <h3 style="color:blue">Introduction to Gen AI provided by Google Cloud</h3>
+                        <h3>Introduction to Gen AI provided by Google Cloud</h3>
                         <p><strong>Issued by: Simplilearn</strong></p>
                         <p>July 2025</p>
-                        <p> Gained knowledge about Gen AI(basics)</p>
-                        <a href="https://drive.google.com/file/d/116Vvs7hyurvDVHDR71VAB2QWyoc2JIyY/view?usp=sharing"> certificate link</a>
+                        <p>Gained knowledge about Gen AI (basics)</p>
+                        <a href="https://drive.google.com/file/d/116Vvs7hyurvDVHDR71VAB2QWyoc2JIyY/view?usp=sharing" class="cert-link">Certificate link</a>
                     </div>
                 </div>    
             </div>
         </div>
     </section>
+
     <!-- Project Section -->
     <section id="projects">
         <div class="container">
             <h2>Projects</h2>
             <div class="project">
                 <div class="project-img">
-                    <i class="fas fa-laptop-code"></i>
+                    <img src="image.png" alt="portfolio image">
                 </div>
                 <div class="project-details">
                     <h3>Portfolio Website</h3>
@@ -128,48 +127,52 @@
             </div>
         </div>
     </section>
+
     <!-- Contact Section -->
-     <section id="contact">
-   <div id="contact-section" class="section">
-                    <h2 class="section-title">Get In Touch</h2>
-                    <div class="contact-info">
-                        <a href="mailto:bothamollabavyasri@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-card" style="text-decoration: none; color: inherit;">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div>
-                                <h4>Email</h4>
-                                <p>bothamollabavyasri@gmail.com</p>
-                            </div>
-                        </a>
-                        <div class="contact-card">
-                            <div class="contact-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div>
-                                <h4>Phone</h4>
-                                <p>+91 9014524859</p>
-                            </div>
-                        </div>
-                        <a href="https://www.linkedin.com/in/bhavyasri-bothamolla-852375290" target="_blank" rel="noopener noreferrer" class="contact-card" style="text-decoration: none; color: inherit;">
-                            <div class="contact-icon">
-                                <i class="fas fa-linkedin"></i>
-                            </div>
-                            <div>
-                                <h4>LinkedIn</h4>
-                                <p>linkedin.com/in/Bhavyasri bothamolla</p>
-                            </div>
-                        </a>
-                        <a href="https://github.com/Bhavyasri1415" target="_blank" rel="noopener noreferrer" class="contact-card" style="text-decoration: none; color: inherit;">
-                            <div class="contact-icon">
-                                <i class="fas fa-github"></i>
-                            </div>
-                            <div>
-                                <h4>GitHub</h4>
-                                <p>github.com/Bhavyasri1415</p>
-                            </div>
-                        </a>
+    <section id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-info">
+                <a href="mailto:bothamollabavyasri@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
                     </div>
-                  </section>
+                    <div>
+                        <h4>Email</h4>
+                        <p>bothamollabavyasri@gmail.com</p>
+                    </div>
+                </a>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                <div>
+                        <h4>Phone</h4>
+                        <p>+91 9014524859</p>
+                    </div>
                 </div>
+                <a href="https://www.linkedin.com/in/bhavyasri-bothamolla-852375290" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-linkedin"></i>
+                    </div>
+                    <div>
+                        <h4>LinkedIn</h4>
+                        <p>linkedin.com/in/Bhavyasri bothamolla</p>
+                    </div>
+                </a>
+                <a href="https://github.com/Bhavyasri1415" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <div class="contact-icon">
+                        <i class="fas fa-github"></i>
+                    </div>
+                    <div>
+                        <h4>GitHub</h4>
+                        <p>github.com/Bhavyasri1415</p>
+                    </div>
+                </a>
             </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
